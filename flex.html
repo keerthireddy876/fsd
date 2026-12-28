@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FLEX BOX</title>
+    </head>
+    <style>
+        h2{
+            height: 70px;
+            text-align: center;
+            align-items: center;
+            color: blanchedalmond;
+            background-color: rgb(76, 175, 241);
+        }
+        .container{
+            display:flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: rgb(183, 152, 255);
+            height: 300px;
+        }
+        .box{
+            height:100px;
+            width:200px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            color:blue;
+            background-color: rgb(169, 250, 250);
+        }
+        footer
+        {
+            height: 70px;
+            text-align: center;
+            align-items: center;
+            color: blanchedalmond;
+            background-color: rgb(211, 41, 245);
+        }
+         @media (max-width: 600px) {
+        header {
+            flex-direction: column;
+            gap: 15px;
+        }
+        nav {
+            flex-wrap: wrap;
+        }
+    }
+    </style>
+    <body>
+        <h2>FLEX BOX</h2>
+    <div class="container">
+          <div class="box">HTML</div>
+          <div class="box">CSS</div>
+         <div class="box">JAVA</div>
+    </div>
+         <footer>@2026mail</footer>
+    </body>
+</html>
